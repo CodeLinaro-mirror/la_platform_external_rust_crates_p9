@@ -3,7 +3,7 @@
   "tests": true,
   "package": {
     "p9": {
-      "patch": "Android.bp.patch",
+      "patch": "patches/Android.bp.patch",
       "host_first_multilib": true
     }
   }
